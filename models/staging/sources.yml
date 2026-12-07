@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: jaffle_shop
+    schema: jaffle_shop
+    description: Raw Jaffle Shop sample data
+    tables:
+      - name: customers
+      - name: orders
+      - name: payments
